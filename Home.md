@@ -1,0 +1,1 @@
+This repository is a Single Page Application which contains references to my public projects. The source code of this site is located in the [learnerbot-web](https://github.com/learnerbot/learnerbot-web) repository.
